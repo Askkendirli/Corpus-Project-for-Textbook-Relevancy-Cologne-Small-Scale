@@ -1,7 +1,7 @@
 Educational English in Green Line G9 compared with general, spoken and news English
 Study by Imen Abdelhak and Ahmet Şadan Kutay Kendirli
 
-For the independent replication edition, begin with START_HERE.txt. ANTCONC_WALKTHROUGH.txt covers a desktop replication. RESULTS_MAP.txt locates each reported table.
+For the independent replication edition, download the provided .zip package, preferably extract it to your preferred working environment for the project, and begin with START_HERE.txt. ANTCONC_WALKTHROUGH.txt covers a desktop replication. RESULTS_MAP.txt locates each reported table.
 
 1. What is compared
 
